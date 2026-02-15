@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-02-15T10:17:01.096298",
+    "existing_rows": 21605,
+    "new_rows": 7325,
+    "combined_rows": 28930,
+    "dedup_method": "keep_new"
+  }
+]
